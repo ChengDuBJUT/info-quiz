@@ -1,0 +1,4 @@
+tools/source.bak_*/
+tools/source/*.bak-*
+tools/.github-ips.json
+.workbuddy/

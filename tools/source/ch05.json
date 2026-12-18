@@ -1,0 +1,347 @@
+{
+  "id": 5,
+  "title": "文献管理工具 EndNote",
+  "short": "第5章 EndNote 使用",
+  "stars": 5,
+  "keywords": ["EndNote", "Output Styles", "Citations", "Bibliography", "Templates", "Author Lists", "Author Name", "Sort Order", "Reference Type", "Thesis", "Update Citations and Bibliography", "Select Another Style", "句首", "句中", "引证关系", "参考文献", "施引文献"],
+  "goals": [
+    "知道 EndNote 的主要功能与 Word 集成流程（建立 library、导入、分组、插入引文、生成/更新参考文献）。",
+    "掌握 Output Style 编辑树：Citations/Bibliography 下的 Templates、Author Lists、Author Name、Sort Order 各自控制什么，能修改正文与文末的作者数量、等/et al、姓名格式。",
+    "会在 EndNote 中改 Reference Type 与字段（如学位论文补 Place Published/University），能解释「标号/作者-年份」、句首/句中、一键切换样式与一键更新。",
+    "厘清引证关系：参考文献（被引文献）向后追溯，施引文献向前追踪。"
+  ],
+  "sections": [
+    {
+      "id": "5.1",
+      "title": "EndNote 的功能与基本流程",
+      "points": [
+        {"t": "EndNote 主要功能", "n": "建立 library（文献库）、导入文献、文献分组、查找全文、文献分析、随时学习、阅读笔记、PDF 预览、期刊模板、插入参考文献、生成参考文献。"},
+        {"t": "文献格式修改的两大对象", "n": "① 文内引用格式（in-text citation，如角标 [1] 或 陈劲（2013））；② 文末参考文献格式（bibliography/reference list）。另可一键切换参考文献格式。"},
+        {"t": "Word 第集", "n": "安装 EndNote 后在 Word 出现 EndNote 选项卡：插入引文（Insert Citation）、编辑引文、选择样式（Style/Select Another Style）、更新引文与参考文献（Update Citations and Bibliography）、Configure Bibliography 等。"}
+      ],
+      "tips": [
+        "记住两条线：EndNote 程序内改「输出样式（Output Style）」→ 决定格式；Word 里 EndNote 选项卡 → 选样式/插引文/更新。",
+        "EndNote 修改 Output Style：Tools → Output Styles → Edit \"样式名\"；只有通过 Edit 打开样式并保存，改动才会作用于之后的引用。",
+        "样式改动后，Word 文档要按「更新引文和参考文献」才会整体刷新，不用逐条改。"
+      ],
+      "code": [
+        "EndNote 主流程：\n  File/新建 → 建 Library → 导入/手工录入文献 → 分组管理 → 阅读/笔记\n  → Word 中 Insert Citation 插入引文 → 选择 Output Style\n  → Update Citations and Bibliography 生成文末参考文献\n\nEndNote 修改格式：Tools → Output Styles → Edit \"样式名\"\n  ├─ Citations（文内引用）\n  │    ├─ Templates        引用模板（数字/作者-年份）\n  │    ├─ Author Lists     作者显示数量 + 等/et al\n  │    ├─ Author Name      姓名格式/大小写/缩写\n  │    └─ Sort Order       括号内多文献排序\n  └─ Bibliography（文末参考文献）\n       ├─ Templates        各类型文献模板（Reference Types）\n       ├─ Author Lists     文末作者显示数量 + 等/et al\n       ├─ Author Name      文末姓名格式\n       └─ Sort Order / Layout / Field Substitutions 等"
+      ]
+    },
+    {
+      "id": "5.2",
+      "title": "Output Style：改正文/文末格式的具体位置",
+      "summary": "「作者数量在正文和文末怎么分开改」「Author Lists 和 Author Name 有什么区别」都在这里。",
+      "points": [
+        {"t": "Output Styles → Edit \"样式\"", "n": "PPT 路径：Tools → Output Styles → Edit \"…\"。左侧导航树分 Citations（引文）、Bibliography（参考文献）、Footnotes（脚注）、Figures & Tables（图表）。选择某节点后右侧编辑具体内容。"},
+        {"t": "Citations → Templates", "n": "定义正文引用模板（In-Text Citation Template）。如顺序编码制 Citation 模板为 [Bibliography Number]（正文呈现 [1] 角标）；著者-出版年制有 Citation 与 Citation - Author (Year) 两个模板，后者形如 Author(Year)，用于句首「陈劲（2013）指出…」。"},
+        {"t": "Citations → Author Lists", "n": "设置正文引用的作者分隔符（1–2 位、多位的分隔与「和」）以及「Abbreviated Author List（缩写作者列表）」：如 If 3 or more authors, list the first 1 author(s) and abbreviate with 等——控制正文显示前几位、多少位以上用「等」。★ 这是修改「正文作者数量」的地方。"},
+        {"t": "Citations → Author Name", "n": "设置正文作者姓名格式：姓/名顺序、名的缩写、大小写（Capitalization）等；作者注释 PPT 写「authorname 是是否大小写等」——它管姓名写法，不管显示人数。"},
+        {"t": "Citations → Sort Order", "n": "设置同一括号内多篇引用的排序方式：Same as bibliography / Author + Title / Author + Year + Title / Year + Author / Don't Sort / Other；也影响正文引用出现顺序。PPT 标注「sort order 略看」。"},
+        {"t": "Bibliography → Templates", "n": "文末参考文献模板：按文献类型（Reference Type）分别定义模板字段与标点。左上角 Reference Types 按钮可切换 Generic、Book、Book Section、Conference Proceedings、Journal Article、Electronic Article、Electronic Book、Thesis、Patent、Report、Standard、Web Page 等；如 Journal Article 模板为 Author. Title. Journal. Year, Volume(Issue): Pages."},
+        {"t": "Bibliography → Author Lists", "n": "设置文末参考文献的作者显示数量与省略词。图中 Chinese Std GBT7714 (numeric) 样式设：If 3 or more authors, list the first 3 author(s) and abbreviate with: 「, 等.」。★ 这是修改「文末作者数量/等」的地方；与正文 Citations → Author Lists 是**分开的两套**。"},
+        {"t": "Bibliography → Author Name", "n": "设置文末作者姓名格式（如姓前名后、名缩写无点、大小写等）；英文作者 Wang X 的写法由此处与模板共同决定。"},
+        {"t": "Bibliography 其他节点", "n": "Layout（每条结束符/悬挂缩进）、Sort Order（文末各条排序）、Field Substitutions（字段替换）、Categories、Editor Lists、Editor Name、Title Capitalization。"},
+        {"t": "正文与文末作者数量可以不同", "n": "示例样式：Citations → Author Lists 设为「3 位以上只列前 1 位 + 等」；Bibliography → Author Lists 设为「3 位以上列前 3 位 + , 等.」。所以正文可显示「陈劲等（2013）」，文末显示「尹西明, 陈劲, 海本禄. 2019. …」。"}
+      ],
+      "tips": [
+        "★ 修改「正文引用的作者人数/等」：Citations → Author Lists；修改「文末参考文献的作者人数/等」：Bibliography → Author Lists。两处独立，不要只改一个以为两边都变。",
+        "★ Author Lists 管「几个作者 + 等/et al」；Author Name 管「姓名顺序/缩写/大小写」。题目问 authorname 与 authorlist 区别就答这个。",
+        "★ 文内作者-年份的句首/句中：句首用 Citation - Author (Year) 模板（Author 在括号外，如 陈劲（2013））；句中用普通 Citation/括号形式（（陈劲, 2013））；括号内多篇排序在 Citations → Sort Order。",
+        "★ 改文末某类型（期刊/图书/学位论文）模板：Bibliography → Templates → 选 Reference Type → 修改字段与标点；改作者数量则去 Bibliography → Author Lists。",
+        "★ 表内「等.」的标点与空格要和模板一致（图里是「, 等.」前有逗号空格、后有句点），不要写成「, et al.」混在中文文献里。"
+      ],
+      "code": [
+        "Citations（正文引用）\n  Templates      — 正文引用长什么样： [Bibliography Number] / Author(Year)\n  Author Lists   — 正文显示几位作者 + 用什么缩写（等 / et al）★改正文作者数量\n  Author Name    — 姓名格式（姓前名后/缩写/大小写）\n  Sort Order     — 同括号内多篇引用的排列顺序\n\nBibliography（文末参考文献）\n  Templates      — 各 Reference Type 的著录模板（Journal Article/Book/Thesis/…）\n  Author Lists   — 文末列前几位作者 + 「, 等.」或「, et al」★改文末作者数量\n  Author Name    — 文末姓名格式\n  Sort Order / Layout / Field Substitutions / Categories\n\n示例（Chinese Std GBT7714 numeric）：\n  正文 Author Lists：3 位以上 → 前 1 位 + 等        → 陈劲等（2013）\n  文末 Author Lists：3 位以上 → 前 3 位 + 「, 等.」 → 尹西明, 陈劲, 海本禄. 2019. …"
+      ]
+    },
+    {
+      "id": "5.3",
+      "title": "Reference Type、作业改错与 Word 一键更新",
+      "points": [
+        {"t": "修改某条文献的 Reference Type", "n": "在 EndNote 文献库选中条目 → 右侧/编辑窗口的 Reference 面板 → Reference Type 下拉（Journal Article、Magazine Article、Newspaper Article、Thesis、Web Page、Patent、Report、Standard、Online Database 等）。切换类型后，下面可填写的字段随之变化。"},
+        {"t": "学位论文缺授予单位/所在地怎么修", "n": "PPT 错例：郭俊芳. 基于语义挖掘…[D], 2016.（缺所在地、授予单位）。做法：把该条 Reference Type 改为 Thesis；补填 Place Published（北京）、University（北京理工大学）、Year（2016）等字段；保存后在 Word 更新引文和参考文献，得到：郭俊芳. 基于语义挖掘…[D]. 北京: 北京理工大学, 2016."},
+        {"t": "中文文献出现 et al / 作者不全", "n": "原因一：用了英文样式或 Author Lists 缩写词为 et al → 改用中文 GBT7714 样式，或在 Bibliography → Author Lists 把缩写词改为「, 等.」；原因二：条目里作者没录全（只录 1 位）→ 在文献记录里补全作者，样式才会按前 3 位+等输出（如周源, 刘怀兰, 廖岭, 等）。"},
+        {"t": "文末显示前 N 位与「等/et al」混排", "n": "Bibliography → Author Lists 中「If 3 or more authors, list the first 3 author(s) and abbreviate with: , 等.」（中文样式）；英文文献要 , et al. 时应使用英文样式/英文文献规则，不能中英混排。"},
+        {"t": "Word 中一键切换样式", "n": "Word 的 EndNote 选项卡 → 样式下拉框/Style 菜单 → Select Another Style… → 选 Chinese Std GBT7714 (numeric) 或 Chinese Std GBT7714 (author-year) 等 → 文档中所有正文引用与文末参考文献一次性重排。"},
+        {"t": "Word 中一键更新", "n": "修改了 EndNote 库条目或 Output Style 后，在 Word EndNote 选项卡点 Update Citations and Bibliography（更新引文和参考文献），全文引文编号/作者格式与文末列表自动刷新，无需手改。"},
+        {"t": "文末参考文献格式一键切换示例", "n": "同一批文献可在顺序编码制（[1][2]…）与著者-出版年制（陈劲（2013）…；文末按作者字母序）之间一键切换；也可以换成其他期刊样式。"},
+        {"t": "引证关系：参考文献与施引文献", "n": "目标文献（种子文献）的参考文献（被引文献，Cited References）是它引用的文献，向过去/向后追溯，参考文献的参考文献可继续展开成引文树（参考文献列表）；施引文献（Citing Articles）是引用了目标文献的文献，向未来/向前追踪，得到施引文献列表。"},
+        {"t": "引证关系的查找（WOS）", "n": "在 WOS 记录页：Cited References 看该文引用的参考文献（向后），Times Cited / Citing Articles 看引用该文的施引文献（向前）；配合引文索引 SCI/SSCI/A&HCI、CSCD、CSSCI 使用。EndNote 管理题录与格式，不自动生成引文索引。"}
+      ],
+      "tips": [
+        "★ 「改 Reference Type」有两个场景：① 改某条文献类型 → 在文献记录的 Reference Type 字段（选 Thesis 后才有 University/Place Published 字段）；② 改某类型（如 Journal Article）的文末模板 → Output Style → Bibliography → Templates → Reference Types 选类型。",
+        "★ 学位论文错例只写 [D], 2016 的根源：类型/字段缺失（Place Published、University）；不是手工在 Word 里补字，而是在 EndNote 改字段后让 Word 更新。",
+        "★ 「一键更新」= Update Citations and Bibliography；「一键切换样式」= Select Another Style。两者不同：前者刷新数字/格式，后者换整套样式。",
+        "★ 引证方向：参考文献 = 被引 = 向过去（目标→ref1→…引文树）；施引文献 = 引用了目标 = 向未来（施引文献列表）。和「由近及远/由远及近」对应记。",
+        "EndNote 里样式修改后记得保存（File → Save / Save As），再回 Word 点更新；未保存的样式改动不会反映到文档。"
+      ],
+      "code": [
+        "EndNote 库条目编辑面板：\n  Reference Type → Journal Article / Thesis / Patent / Web Page / Report / Standard …\n  Thesis 专属字段：University（授予单位）、Place Published（所在地）、Year、Degree…\n\nPPT 错例 → 修正：\n  ✗ 郭俊芳. 基于语义挖掘的技术创新路径分析与评价方法研究[D], 2016.\n  ✓ 郭俊芳. 基于语义挖掘的技术创新路径分析与评价方法研究[D].\n     北京: 北京理工大学, 2016.\n\nWord 里：\n  EndNote 选项卡 → Style / Select Another Style → Chinese Std GBT7714 (numeric)\n  EndNote 选项卡 → Update Citations and Bibliography（一键更新）\n  修改 EndNote 文献/样式 → 回 Word 点更新 → 全文自动刷新\n\n引证关系：\n  参考文献(被引文献) ← 目标文献 → 施引文献(引用了它)\n  向后/向过去：目标 → ref1 → ref1 的参考文献 … = 引文树\n  向前/向未来：引用目标文献的所有文献 = 施引文献列表"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "5-1", "type": "单选", "level": "基础",
+      "stem": "下列哪一项不属于 EndNote 的主要功能？",
+      "options": ["建立文献 library、导入文献与分组管理", "在 Word 中插入引文并生成参考文献", "查找全文、PDF 预览、阅读笔记", "在线剪辑视频"],
+      "answer": 3,
+      "explain": "EndNote 是文献管理工具：建库、导入、分组、找全文、分析、阅读笔记、PDF 预览、期刊模板、插入引文、生成参考文献等；不用于视频剪辑。",
+      "optNotes": ["属于 EndNote 功能", "属于核心功能", "属于其功能", "不属于文献管理功能"]
+    },
+    {
+      "id": "5-2", "type": "单选", "level": "必考",
+      "stem": "在 EndNote 中自定义输出样式（改引用格式）的正确菜单路径是：",
+      "options": ["Tools → Output Styles → Edit \"样式名\"", "File → Export → Style", "Edit → Find and Replace", "View → Toolbars"],
+      "answer": 0,
+      "explain": "PPT 明确：Tools → Output Styles → Edit \"…\"，打开 Output Style 编辑器，左侧树中选择 Citations / Bibliography 等节点修改。",
+      "optNotes": ["正确", "Export 是导出，不编辑样式", "查找替换不是样式编辑", "工具栏与样式编辑无关"]
+    },
+    {
+      "id": "5-3", "type": "单选", "level": "必考",
+      "stem": "要修改「正文引用里作者显示几位、超过几位用『等』」，应在 Output Style 的哪一项设置？",
+      "options": ["Citations → Author Lists", "Citations → Templates", "Bibliography → Author Lists", "Citations → Author Name"],
+      "answer": 0,
+      "explain": "正文引用的作者数量与省略词在 Citations → Author Lists（Abbreviated Author List）；文末作者数量则在 Bibliography → Author Lists；Author Name 管姓名格式。",
+      "optNotes": ["正确", "Templates 管引用模板（数字/作者年份样式）", "这是文末参考文献的作者数量", "Author Name 管姓名写法/大小写"]
+    },
+    {
+      "id": "5-4", "type": "单选", "level": "必考",
+      "stem": "要修改「文末参考文献里作者显示几位、超过几位用『，等』或 et al」，应在 Output Style 的哪一项设置？",
+      "options": ["Bibliography → Author Lists", "Citations → Author Lists", "Bibliography → Templates", "Bibliography → Layout"],
+      "answer": 0,
+      "explain": "文末参考文献作者数量与缩写词在 Bibliography → Author Lists；截图里就设了「If 3 or more authors, list the first 3 author(s) and abbreviate with: , 等.」。",
+      "optNotes": ["正确", "这是正文引用作者数量", "Templates 管各类型文献的著录模板", "Layout 管版式/缩进/分隔"]
+    },
+    {
+      "id": "5-5", "type": "单选", "level": "重点",
+      "stem": "关于 Output Style 中 Author Name 的作用，正确的是：",
+      "options": ["控制作者显示几位", "控制作者姓名格式（姓前名后、缩写、大小写等）", "控制参考文献排序", "控制字体字号"],
+      "answer": 1,
+      "explain": "Author Name 负责姓名写法（姓名顺序、名缩写、大小写等）；作者显示数量由 Author Lists 控制。",
+      "optNotes": ["人数归 Author Lists", "正确", "排序归 Sort Order", "版式不归 Author Name"]
+    },
+    {
+      "id": "5-6", "type": "单选", "level": "重点",
+      "stem": "在 EndNote Output Style 中，同一括号内多篇引用的排列顺序（如按年份还是按作者）由哪一项控制？",
+      "options": ["Citations → Sort Order", "Citations → Templates", "Bibliography → Layout", "Figures & Tables"],
+      "answer": 0,
+      "explain": "Citations → Sort Order 选择 Same as bibliography / Author + Title / Author + Year + Title / Year + Author 等；Bibliography → Sort Order 管文末列表顺序。",
+      "optNotes": ["正确", "模板管单条引用外观", "Layout 管文末版式", "图表节点管图表题注"]
+    },
+    {
+      "id": "5-7", "type": "单选", "level": "必考",
+      "stem": "在 EndNote 中要修改「期刊论文」在文末的著录模板，应进入：",
+      "options": ["Bibliography → Templates，并用 Reference Types 选择 Journal Article", "Citations → Author Lists", "Reference → Reference Type", "File → Import"],
+      "answer": 0,
+      "explain": "文末各类型的著录模板在 Bibliography → Templates，通过 Reference Types 按钮选择 Journal Article 等类型后编辑字段与标点。",
+      "optNotes": ["正确", "Author Lists 只管作者数量", "Reference Type 是单条文献类型字段", "Import 是导入文献"]
+    },
+    {
+      "id": "5-8", "type": "单选", "level": "必考",
+      "stem": "EndNote 中参考文献条目「郭俊芳. 基于语义挖掘…[D], 2016.」缺少「北京: 北京理工大学」，最根本的修正方法是：",
+      "options": ["直接把该条文献的 Reference Type 改为 Thesis，并补填 Place Published（北京）与 University（北京理工大学）字段，再在 Word 更新", "在 Word 里手动打字补上", "换一个样式就行", "删掉这条文献"],
+      "answer": 0,
+      "explain": "该错误源自文献类型/字段缺失：改为 Thesis 后会出现 University、Place Published 等字段，填好并在 Word 中 Update Citations and Bibliography 即可生成完整著录。",
+      "optNotes": ["正确", "手动补不能随样式切换自动维护", "换样式不会凭空产生缺失字段", "不能解决格式问题"]
+    },
+    {
+      "id": "5-9", "type": "单选", "level": "重点",
+      "stem": "在 EndNote 文献库中，要把一条文献从 Journal Article 改成 Thesis 类型，应操作：",
+      "options": ["选中该文献 → Reference 面板中的 Reference Type 下拉框选 Thesis", "Tools → Output Styles → Edit", "Word EndNote 选项卡 → Update", "File → Import"],
+      "answer": 0,
+      "explain": "每条文献的 Reference Type 是记录字段，在文献编辑面板的下拉框切换；切换后可用字段随之改变（Thesis 有 University、Place Published 等）。Output Styles 里的 Templates 是改输出模板，不是改单条文献类型。",
+      "optNotes": ["正确", "那是改输出样式", "那是更新 Word 引文", "那是导入题录"]
+    },
+    {
+      "id": "5-10", "type": "单选", "level": "重点",
+      "stem": "关于正文与文末的作者显示数量，下列说法正确的是：",
+      "options": ["正文与文末共用同一个 Author Lists 设置，改一处两边都变", "Citations → Author Lists 与 Bibliography → Author Lists 是分开的，可以分别设定正文列前 1 位+等、文末列前 3 位+等", "只能改文末，正文作者数量不能改", "由 Author Name 统一决定"],
+      "answer": 1,
+      "explain": "Output Style 的 Citations 和 Bibliography 各有自己的 Author Lists 节点；截图里正文前 1 位+等、文末前 3 位+「, 等.」就是分开设置的。",
+      "optNotes": ["错误：分开设置", "正确", "正文也能改（Citations → Author Lists）", "Author Name 管姓名格式不管数量"]
+    },
+    {
+      "id": "5-11", "type": "单选", "level": "重点",
+      "stem": "关于 EndNote 里「Author Lists」与「Author Name」的区别，正确的是：",
+      "options": ["Author Lists 管显示个数与等/et al，Author Name 管姓名格式（姓前名后、缩写、大小写等）", "两者完全一样", "Author Name 管显示人数，Author Lists 管序号", "Author Lists 只用于脚注"],
+      "answer": 0,
+      "explain": "Lists=列表（几个作者、省略词、分隔符）；Name=姓名本身怎么写（顺序、缩写、大小写）。",
+      "optNotes": ["正确", "不是一回事", "说反了", "Author Lists 正文/文末都有"]
+    },
+    {
+      "id": "5-12", "type": "单选", "level": "重点",
+      "stem": "在中文著者-出版年制样式中，句首引用写成「陈劲（2013）指出…」（作者在括号外），依赖的模板是：",
+      "options": ["Citation - Author (Year) 模板", "Bibliography → Templates 的 Journal Article 模板", "[Bibliography Number] 模板", "Footnotes 模板"],
+      "answer": 0,
+      "explain": "Output Style 里 Citations → Templates 有 Citation - Author (Year)（形如 Author(Year)），用于作者作为句子成分的句首引用；普通 Citation/Author-Year 用于括号内的句中引用。",
+      "optNotes": ["正确", "文末模板不是正文", "[Bibliography Number] 是顺序编码制数字角标", "脚注不是正文引用"]
+    },
+    {
+      "id": "5-13", "type": "单选", "level": "重点",
+      "stem": "正文用括号形式「（陈劲, 2013）」引用时，若要调整同一括号内多篇文献的先后顺序，应改：",
+      "options": ["Citations → Sort Order", "Bibliography → Templates", "Citations → Author Name", "Word 的字体设置"],
+      "answer": 0,
+      "explain": "多篇引文在括号内的排序由 Citations → Sort Order 控制（Same as bibliography / Author + Title / Year + Author 等）。",
+      "optNotes": ["正确", "文末模板不管正文括号内排序", "Author Name 管姓名格式", "字体无关"]
+    },
+    {
+      "id": "5-14", "type": "单选", "level": "必考",
+      "stem": "在 EndNote 中修改了某条文献信息或输出样式后，Word 文档中的引文与文末参考文献如何整体刷新？",
+      "options": ["逐个手动改写正文和文末", "Word 的 EndNote 选项卡 → Update Citations and Bibliography", "重启电脑", "重新安装 EndNote"],
+      "answer": 1,
+      "explain": "Update Citations and Bibliography 会按当前库与样式重新生成全部引文与参考文献。",
+      "optNotes": ["不需要手改", "正确", "无关", "无关"]
+    },
+    {
+      "id": "5-15", "type": "单选", "level": "必考",
+      "stem": "在 Word 中要把所有引文从顺序编码制一键切换成著者-出版年制（或换期刊样式），应：",
+      "options": ["EndNote 选项卡的样式下拉框 → Select Another Style… 选对应样式", "手动改每处引文", "删除所有引文重新写", "在 Word 样式里改标题字体"],
+      "answer": 0,
+      "explain": "EndNote 选项卡提供样式切换（Select Another Style），选择 Chinese Std GBT7714 (numeric)/(author-year) 等，正文与文末一键重排。",
+      "optNotes": ["正确", "不必手改", "不必删", "Word 样式不是 EndNote 样式"]
+    },
+    {
+      "id": "5-16", "type": "单选", "level": "重点",
+      "stem": "顺序编码制样式在 EndNote 正文引用模板中通常使用的字段是：",
+      "options": ["[Bibliography Number]", "Author(Year)", "Pages", "ISBN"],
+      "answer": 0,
+      "explain": "顺序编码制正文引用用 [Bibliography Number]（显示 [1][2]…）；Author(Year) 是著者-出版年制模板。",
+      "optNotes": ["正确", "作者-年份制用", "Pages 不是引用编号", "ISBN 与引用无关"]
+    },
+    {
+      "id": "5-17", "type": "单选", "level": "重点",
+      "stem": "关于目标文献（种子文献）的「参考文献」与「施引文献」，正确的是：",
+      "options": ["参考文献是目标文献引用的文献（被引文献），往过去追溯；施引文献是引用了目标文献的文献，往未来追踪", "参考文献是引用目标文献的文献；施引文献是目标文献引用的文献", "两者是同一类文献", "施引文献只能通过 EndNote 查找，不能在 WOS 查"],
+      "answer": 0,
+      "explain": "参考文献（被引文献，Cited References）是目标文献引用过的文献，向过去/向后追溯可形成引文树；施引文献（Citing Articles）是引用目标文献的后来文献，向前/向未来追踪得到施引文献列表。WOS 的 Cited References 与 Times Cited/Citing Articles 可查。",
+      "optNotes": ["正确", "方向说反了", "不同方向的两类文献", "WOS 有 Cited References 和 Citing Articles"]
+    },
+    {
+      "id": "5-18", "type": "单选", "level": "重点",
+      "stem": "在 EndNote 文献记录编辑面板，下列哪种 Reference Type 可用于著录学位论文并填写 University 等字段？",
+      "options": ["Journal Article", "Thesis", "Book", "Patent"],
+      "answer": 1,
+      "explain": "学位论文选 Thesis 类型，才会出现 University（授予单位）、Place Published（所在地）等对应字段；Journal Article 用于期刊论文，Book 用于图书，Patent 用于专利。",
+      "optNotes": ["期刊论文类型", "正确", "图书类型", "专利类型"]
+    },
+    {
+      "id": "5-19", "type": "单选", "level": "重点",
+      "stem": "在 EndNote 里要修改某类文献（如 Thesis）在文末的输出模板（字段顺序与标点），应进入：",
+      "options": ["Bibliography → Templates → Reference Types → 选 Thesis", "Citations → Author Lists", "文献库的 Find Full Text", "Word 的 Insert Citation"],
+      "answer": 0,
+      "explain": "文末模板按 Reference Type 分；Bibliography → Templates 面板的 Reference Types 按钮能切换 Book/Journal Article/Thesis 等并分别编辑模板。",
+      "optNotes": ["正确", "Author Lists 只是作者数量", "Find Full Text 找全文", "Insert Citation 是插引文"]
+    },
+    {
+      "id": "5-20", "type": "单选", "level": "重点",
+      "stem": "一篇论文有 4 位中文作者，但 EndNote 输出成「周源, 刘怀兰, 廖岭, et al.」。下列排查与修正最合理的是：",
+      "options": ["把 Bibliography → Author Lists 的缩写词改为「, 等.」并使用中文 GBT7714 样式；同时检查记录里作者是否录全", "把文献类型改成 Book", "删除该文献", "把正文引文模板改为 Author(Year)"],
+      "answer": 0,
+      "explain": "et al 出现在中文文献，多因样式/Author Lists 缩写词用英文或用了英文样式；改中文样式与缩写词为「, 等.」，并确认 4 位作者都在记录里（前 3 位+等）。",
+      "optNotes": ["正确", "与文献类型无关（期刊仍是 Journal Article）", "不能解决问题", "Author(Year) 是正文模板，与文末 et al 无关"]
+    },
+    {
+      "id": "5-M1", "type": "多选", "level": "基础",
+      "stem": "下列属于 EndNote 主要功能的有：",
+      "options": ["建立 library、导入文献与文献分组", "查找全文、PDF 预览与阅读笔记", "插入参考文献、生成参考文献", "期刊模板与文献格式一键切换"],
+      "answer": [0, 1, 2, 3],
+      "explain": "四项均为 PPT 列出的 EndNote 功能。",
+      "optNotes": ["正确", "正确", "正确", "正确"]
+    },
+    {
+      "id": "5-M2", "type": "多选", "level": "重点",
+      "stem": "在 EndNote 的 Output Style 中，可以修改的格式包括：",
+      "options": ["文中引文格式（角标或作者-年份）", "文末参考文献格式", "脚注格式", "图 & 表格式"],
+      "answer": [0, 1, 2, 3],
+      "explain": "PPT：Tools → Output Styles → Edit，可设置文中引文格式、文末引文格式、脚注格式、图&表格式。",
+      "optNotes": ["正确", "正确", "正确", "正确"]
+    },
+    {
+      "id": "5-M3", "type": "多选", "level": "重点",
+      "stem": "在 Output Style 的 Citations 节点下，可以直接设置的项目有：",
+      "options": ["Templates（引用模板）", "Author Lists（作者列表/显示数量）", "Author Name（姓名格式）", "Sort Order（引文排序）"],
+      "answer": [0, 1, 2, 3],
+      "explain": "Citations 下包含 Templates、Ambiguous Citations、Author Lists、Author Name、Numbering、Sort Order 等；四项都属于其下。",
+      "optNotes": ["正确", "正确", "正确", "正确"]
+    },
+    {
+      "id": "5-M4", "type": "多选", "level": "必考",
+      "stem": "关于正文/文末作者数量与等/et al 的修改，正确的有：",
+      "options": ["正文作者数量在 Citations → Author Lists 修改", "文末作者数量在 Bibliography → Author Lists 修改", "Author Name 控制姓名格式，不控制显示人数", "修改后要在 Word 中点 Update Citations and Bibliography 刷新"],
+      "answer": [0, 1, 2, 3],
+      "explain": "四项都正确；PPT 截图显示正文可列前 1 位+等、文末列前 3 位+「, 等.」。",
+      "optNotes": ["正确", "正确", "正确", "正确"]
+    },
+    {
+      "id": "5-M5", "type": "多选", "level": "重点",
+      "stem": "关于引证关系与引文检索，说法正确的有：",
+      "options": ["目标文献的参考文献是被引文献，可向后/向过去追溯", "施引文献是引用了目标文献的文献，可向前/向未来追踪", "WOS 中可通过 Cited References 查看参考文献、通过 Times Cited/Citing Articles 查看施引文献", "参考文献的参考文献继续追溯可形成引文树"],
+      "answer": [0, 1, 2, 3],
+      "explain": "四项都正确；EndNote 是文献管理与格式化工具，引文索引关系需用 WOS、CSCD、CSSCI 等引文数据库查。",
+      "optNotes": ["正确", "正确", "正确", "正确"]
+    },
+    {
+      "id": "5-B1", "type": "填空", "level": "必考",
+      "stem": "EndNote 中编辑输出样式的菜单路径是 Tools → Output Styles → ____ \"样式名\"。",
+      "answer": "Edit",
+      "explain": "Tools → Output Styles → Edit \"…\"（也有 Open Style Manager 等菜单）。"
+    },
+    {
+      "id": "5-B2", "type": "填空", "level": "必考",
+      "stem": "在 EndNote Output Style 中，修改「正文引用作者显示数量」的节点是 Citations → ____。",
+      "answer": "Author Lists",
+      "explain": "Citations → Author Lists 管正文作者个数与省略词；文末对应的是 Bibliography → Author Lists。"
+    },
+    {
+      "id": "5-B3", "type": "填空", "level": "必考",
+      "stem": "在 EndNote Output Style 中，修改各类型文献文末著录格式（字段和标点）的节点是 Bibliography → ____。",
+      "answer": "Templates",
+      "explain": "Bibliography → Templates；点击 Reference Types 可按 Journal Article、Book、Thesis 等分别编辑模板。"
+    },
+    {
+      "id": "5-B4", "type": "填空", "level": "重点",
+      "stem": "EndNote 中控制作者姓名格式（姓前名后、缩写、大小写）的节点是 Author ____。",
+      "answer": "Name",
+      "explain": "Author Name 管姓名写法；Author Lists 管作者数量/省略词。"
+    },
+    {
+      "id": "5-B5", "type": "填空", "level": "重点",
+      "stem": "在 Word 中应用 EndNote 一键更新引文与参考文献，按钮名称是 Update Citations and ____。",
+      "answer": "Bibliography",
+      "explain": "Update Citations and Bibliography（更新引文和参考文献）。"
+    },
+    {
+      "id": "5-B6", "type": "填空", "level": "重点",
+      "stem": "引证关系中，目标文献引用的文献称为 ____；引用了目标文献的文献称为 ____。",
+      "answer": "参考文献（被引文献）；施引文献",
+      "answerText": "被引文献（参考文献）；施引文献",
+      "explain": "参考文献（被引文献，Cited References）向过去追溯；施引文献（Citing Articles）向未来追踪。"
+    },
+    {
+      "id": "5-E1", "type": "简答", "level": "必考",
+      "stem": "简述 EndNote 中修改输出样式的路径，以及 Citations、Bibliography 下 Templates、Author Lists、Author Name、Sort Order 的作用；如何实现「正文显示前 1 位+等、文末显示前 3 位+，等.」？",
+      "answer": "路径：Tools → Output Styles → Edit \"样式名\"，打开 Output Style 编辑器，左侧选对应节点修改后保存。\n作用：\n（1）Citations → Templates：正文引用模板（顺序编码制为 [Bibliography Number]；著者-出版年制有 Citation 与 Citation - Author (Year)，后者用于句首作者在括号外）。\n（2）Citations → Author Lists：正文引用的作者显示数量与省略词（如 3 位以上列前 1 位 + 等）。\n（3）Citations → Author Name：正文作者姓名格式（姓名顺序、缩写、大小写）。\n（4）Citations → Sort Order：同一括号内多篇引文的排序（Same as bibliography / Author+Title / Year+Author 等）。\n（5）Bibliography → Templates：文末参考文献模板，按 Reference Types 分类型（Journal Article/Book/Thesis 等）定义字段与标点。\n（6）Bibliography → Author Lists：文末作者显示数量与省略词（3 位以上列前 3 位 + 「, 等.」）。\n（7）Bibliography → Author Name：文末姓名格式；另有 Sort Order/Layout/Field Substitutions 等。\n实现：Citations → Author Lists 的缩写列表设「If 3 or more authors, list the first 1 author(s) and abbreviate with: 等」；Bibliography → Author Lists 设「If 3 or more authors, list the first 3 author(s) and abbreviate with: , 等.」；保存样式后在 Word 点 Update Citations and Bibliography。",
+      "explain": "按「路径 → 两组节点作用 → 具体数值示例」回答；强调 Citations 与 Bibliography 的 Author Lists 分开。"
+    },
+    {
+      "id": "5-E2", "type": "简答", "level": "必考",
+      "stem": "针对 PPT 中的 EndNote 改错题，说明如何修正：(1) 学位论文缺少学位授予单位所在地与授予单位（郭俊芳 [D], 2016.）；(2) 中文文献出现 et al、责任者录入不全；并说明 Word 中如何让修改生效。",
+      "answer": "(1) 学位论文：在 EndNote 文献库选中该条 → Reference 面板把 Reference Type 改为 Thesis → 补填 Place Published（所在地，如 北京）与 University（授予单位，如 北京理工大学）、Year（2016）等字段 → 保存 → Word 中点 Update Citations and Bibliography，输出为「郭俊芳. 基于语义挖掘的技术创新路径分析与评价方法研究[D]. 北京: 北京理工大学, 2016.」\n(2) 中文文献 et al / 作者不全：先检查该条记录的作者字段是否录全（如 4 位作者应都录入，样式才输出前 3 位+等）；再在 Bibliography → Author Lists 把缩写词设为「, 等.」或确认使用 Chinese Std GBT7714 中文样式（而非英文 et al）；若原文确有多位作者而记录只录 1 位，需补全。修改后 Word 点 Update Citations and Bibliography 刷新；如文内也需调整作者数量/等，同步在 Citations → Author Lists 设置。\n(3) 生效：EndNote 里改的是库字段或 Output Style，Word 文档不会自动改字，必须在 EndNote 选项卡点 Update Citations and Bibliography（或切换样式后更新）。",
+      "explain": "三步答：Reference Type+字段；Author Lists 缩写词+记录作者完整；Word 一键更新。可辅以正确格式示例。"
+    },
+    {
+      "id": "5-E3", "type": "简答", "level": "重点",
+      "stem": "EndNote 中 Author Lists 与 Author Name 有什么区别？著者-出版年制中「句首」与「句中」的作者显示在哪里改？同一括号内多篇文献的顺序在哪里改？",
+      "answer": "（1）区别：Author Lists 控制作者列表的显示人数与省略形式（前几位、超过几位用「等/et al」、分隔符等），Citations 与 Bibliography 各有一套；Author Name 控制作者姓名本身的写法（姓前名后、名缩写、大小写、姓的完整度等），不控制人数。（2）句首（作者在句子成分中，如 陈劲（2013）指出）用 Citations → Templates 的 Citation - Author (Year) 模板（Author(Year)）；句中（括号内，如 （陈劲, 2013））用普通 Citation/Author-Year 形式。（3）同一括号内多篇引文的排列顺序在 Citations → Sort Order 修改（Same as bibliography / Author + Title / Author + Year + Title / Year + Author / Don't Sort / Other）。",
+      "explain": "答题抓住 Lists=列表人数/省略，Name=姓名格式；句首 Author (Year) 模板 vs 句中普通；排序在 Citations → Sort Order（PPT 标注略看）。"
+    },
+    {
+      "id": "5-E4", "type": "简答", "level": "重点",
+      "stem": "解释引证关系中的目标文献、参考文献、施引文献、引文树与施引文献列表；如何利用 WOS 查找它们？",
+      "answer": "（1）目标文献（种子文献）：作为起点的文献。（2）参考文献（被引文献，Cited References）：目标文献所引用的文献，代表其研究基础，向过去追溯；对参考文献再查其参考文献，层层向后展开形成「引文树」（参考文献列表）。（3）施引文献（Citing Articles）：引用了目标文献的后来文献，反映后续研究、评论、进展，向未来/向前追踪，得到「施引文献列表」。（4）在 WOS 的记录页：Cited References 链接查看参考文献（向后）；Times Cited / Citing Articles 查看施引文献（向前）；引文索引基础为 SCI、SSCI、A&HCI，中文可用 CSCD、CSSCI。EndNote 负责管理与格式化，不能替代引文索引数据库。",
+      "explain": "用「目标文献为中心：向后=参考文献/被引，向前=施引文献」回答，点出 WOS 两个链接及引文索引名称。"
+    }
+  ]
+}
